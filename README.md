@@ -1,5 +1,5 @@
 
-# City-Wise Weather Forecasting and Alert System Using Machine Learning
+# City-Wise Weather Prediction and Alert System Using Machine Learning
 
 A machine learning-based weather forecasting system providing city-wise
 weather information, 7-day forecasts, next-day temperature predictions,
